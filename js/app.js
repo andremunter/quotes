@@ -2,6 +2,7 @@ const quoteText = document.querySelector('.quote-text');
 const quoteAuthor = document.querySelector('.quote-author');
 const quoteCategory = document.querySelector('.quote-category');
 const newQuoteBtn = document.getElementById('new-quote-btn');
+const themeBtn = document.getElementById('theme-btn');
 
 let quotes = []; // stores quotes from quotes.json
 
@@ -31,7 +32,11 @@ function showRandomQuote() {
     quoteCategory.textContent = current.category;
 }
 
+function toggleTheme() {
+    document.body.classList.toggle('dark-mode');
+}
 
 newQuoteBtn.addEventListener('click', showRandomQuote);
+themeBtn.addEventListener('click', toggleTheme);
 
 loadQuotes();
