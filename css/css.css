@@ -1,11 +1,20 @@
 :root {
-    --bg-color-primary: whitesmoke;
+    --bg-color-primary: #EDF1F5;
     --bg-color-secondary: #dfdfdf;
+    --bg-color-card: #F8FAFC;
     
     --bg-color-primary-dark: #535353;
     --bg-color-secondary-dark: #777777;
     
-    --border-color-primary: #aaaaaa;
+    --border-color-primary: #d0d9e2;
+    --border-color-hover: #b1c8df;
+    
+    --btn-color-primary: #3B5B7C;
+    --btn-color-hover: #2C4660;
+    
+    --font-color-primary: #1e293b;
+    --font-color-secondary: #f8fafc;
+    --font-color-muted: #5b6b7c;
 }
 
 *, *::before, *::after {
@@ -21,6 +30,7 @@ body {
     background-color: var(--bg-color-primary);
     
     font-family: sans-serif;
+    color: var(--font-color-primary);
 }
 
 body.dark-mode {
@@ -34,11 +44,12 @@ footer.dark-mode {
 
 header {
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     min-height: 10dvh;
     background-color: var(--bg-color-secondary);
     border-bottom: 1px solid var(--border-color-primary);
+    padding: 0 1rem 0 1rem;
 }
 
 main {
@@ -65,17 +76,40 @@ footer {
     align-items: center;
     gap: 1rem;
     
-    background-color: var(--bg-color-secondary);
+    background-color: var(--bg-color-card);
     padding: 2rem;
     border: 1px solid var(--border-color-primary);
     border-radius: 12px;
     box-shadow: 0 4px 12px 0 rgba(0, 0, 0, 0.2);
+    
+    transition: border-color 0.1s ease-in-out;
+}
+
+.quote-card:hover {
+    border-color: var(--border-color-hover);
 }
 
 .quote-text {
     font-size: 1.5rem;
 }
 
+.quote-author {
+    color: var(--font-color-muted);
+}
+
 .is-favorite {
     border-color: gold;
+}
+
+button {
+    color: var(--font-color-secondary);
+    border: 1px solid var(--border-color-primary);
+    border-radius: 8px;
+    padding: 0.75rem;
+    background-color: var(--btn-color-primary);
+    transition: background-color 0.1s ease-in-out;
+}
+
+button:hover {
+    background-color: var(--btn-color-hover);
 }
