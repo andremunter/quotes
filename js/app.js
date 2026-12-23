@@ -16,13 +16,12 @@ async function loadQuotes() {
         const response = await fetch('./json/quotes.json');
         
         if (!response.ok) {
-            throw new Error(`Error: ${response.status}`);
+            console.error(`Error: ${response.status}`);
+            return;
         }
         
         quotes = await response.json();
-        console.log(quotes);
-        
-        return quotes;
+        showRandomQuote();
     } catch (error) {
         console.error('Could not fetch quotes: ', error);
     }
@@ -44,20 +43,22 @@ function showRandomQuote() {
 }
 
 function toggleTheme() {
-    document.body.classList.toggle('dark-mode');
+    const isDark = document.body.classList.toggle('dark-mode');
+    themeBtn.textContent = isDark ? 'Light Mode' : 'Dark Mode';
 }
 
 function updateFavoriteQuote() {
     if (!currentQuote) return;
     
     const isFav = favorites.has(currentQuote.id);
-    quoteCard.classList.toggle('is.favorite', isFav);
+    quoteCard.classList.toggle('is-favorite', isFav);
     favBtn.innerHTML = isFav ? '&starf; Favorite Quote' : '&star; Mark as favorite';
 }
 
 function transitionToNewQuote() {
     if (isAnimating) return;
     
+    isAnimating = true;
     quoteCard.classList.add('fly-out');
     
     setTimeout(() => {

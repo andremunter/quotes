@@ -52,7 +52,7 @@ body {
             border-color 0.2s ease;
 }
 
-header {
+    header {
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -91,7 +91,7 @@ footer {
 
 .quote-card {
     max-width: 60%;
-    height: 20rem;
+    min-height: 20rem;
     width: 40rem;
     display: flex;
     text-align: center;
@@ -137,8 +137,13 @@ footer {
     color: var(--font-color-muted);
 }
 
-.is-favorite {
+.quote-card.is-favorite {
     border-color: gold;
+    box-shadow: 0 4px 16px rgba(255, 215, 0, 0.25);
+}
+
+.quote-card.is-favorite:hover {
+    border-color: #d4a017;
 }
 
 button {
@@ -152,4 +157,9 @@ button {
 
 button:hover {
     background-color: var(--btn-color-hover);
+}
+
+button:focus-visible {
+    outline: 2px solid var(--btn-color-hover);
+    outline-offset: 2px;
 }
