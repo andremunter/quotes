@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "quote": "First, solve the problem. Then, write the code.",
+    "author": "John Johnson",
+    "category": "Programmering",
+    "tags": [
+      "kod",
+      "problem-lösning"
+    ]
+  },
+  {
+    "id": 2,
+    "quote": "Simplicity is prerequisite for reliability.",
+    "author": "Edsger W. Dijkstra",
+    "category": "Systemdesign",
+    "tags": [
+      "enkelt",
+      "pålitlighet"
+    ]
+  },
+  {
+    "id": 3,
+    "quote": "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.",
+    "author": "Martin Fowler",
+    "category": "Kodkvalitet",
+    "tags": [
+      "clean-code",
+      "läsbarhet"
+    ]
+  },
+  {
+    "id": 4,
+    "quote": "Talk is cheap. Show me the code.",
+    "author": "Linus Torvalds",
+    "category": "Programmering",
+    "tags": [
+      "open-source",
+      "kod"
+    ]
+  },
+  {
+    "id": 5,
+    "quote": "Make it work, make it right, make it fast.",
+    "author": "Kent Beck",
+    "category": "Agilt & TDD",
+    "tags": [
+      "tdd",
+      "refaktorering"
+    ]
+  },
+  {
+    "id": 6,
+    "quote": "Knowledge is power.",
+    "author": "Francis Bacon",
+    "category": "Filosofi",
+    "tags": [
+      "kunskap",
+      "lärande"
+    ]
+  },
+  {
+    "id": 7,
+    "quote": "The best way to predict the future is to invent it.",
+    "author": "Alan Kay",
+    "category": "Innovation",
+    "tags": [
+      "framtid",
+      "teknik"
+    ]
+  },
+  {
+    "id": 8,
+    "quote": "Code is like humor. When you have to explain it, it’s bad.",
+    "author": "Cory House",
+    "category": "Kodkvalitet",
+    "tags": [
+      "clean-code",
+      "läsbarhet"
+    ]
+  },
+  {
+    "id": 9,
+    "quote": "Fix the cause, not just the symptom.",
+    "author": "Steve Maguire",
+    "category": "Felsökning",
+    "tags": [
+      "debugging",
+      "analys"
+    ]
+  },
+  {
+    "id": 10,
+    "quote": "Experience is the name everyone gives to their mistakes.",
+    "author": "Oscar Wilde",
+    "category": "Erfarenhet",
+    "tags": [
+      "misstag",
+      "lärande"
+    ]
+  }
+]
